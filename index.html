@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Countdown to our Thailand adventure – a modern single-page site with photos, itinerary, packing list, and travel info." />
+    <title>Thailand Trip Countdown — Oct 8, 2025</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <meta name="theme-color" content="#00bfa6" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <nav class="nav">
+        <div class="brand">Thailand 2025</div>
+        <div class="nav-links">
+          <a href="#countdown">Countdown</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#itinerary">Itinerary</a>
+          <a href="#packing">Packing</a>
+          <a href="#info">Travel Info</a>
+        </div>
+      </nav>
+      <div class="hero-inner">
+        <h1>Our Thailand Adventure</h1>
+        <p>Counting down to paradise together</p>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="time"><span id="days">0</span><label>Days</label></div>
+          <div class="time"><span id="hours">0</span><label>Hours</label></div>
+          <div class="time"><span id="minutes">0</span><label>Minutes</label></div>
+          <div class="time"><span id="seconds">0</span><label>Seconds</label></div>
+        </div>
+        <div class="date-target">Trip date: Oct 8, 2025</div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64L48,69.3C96,75,192,85,288,85.3C384,85,480,75,576,90.7C672,107,768,149,864,154.7C960,160,1056,128,1152,117.3C1248,107,1344,117,1392,122.7L1440,128L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path></svg>
+    </header>
+
+    <main class="container">
+      <section id="gallery" class="section">
+        <h2>Photo Inspiration</h2>
+        <div class="grid gallery">
+          <img src="https://images.unsplash.com/photo-1544989164-31dc3c645987?q=80&w=1600&auto=format&fit=crop" alt="Thai long-tail boat on turquoise water" />
+          <img src="https://images.unsplash.com/photo-1505739773365-e9f63f13f633?q=80&w=1600&auto=format&fit=crop" alt="Bangkok temple at sunset" />
+          <img src="https://images.unsplash.com/photo-1494475673543-6a6a27143b22?q=80&w=1600&auto=format&fit=crop" alt="Street food in Bangkok" />
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600&auto=format&fit=crop" alt="Elephants in Chiang Mai" />
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop" alt="Tropical beach in Phuket" />
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1600&auto=format&fit=crop" alt="Phi Phi island cliffs" />
+        </div>
+      </section>
+
+      <section id="itinerary" class="section">
+        <h2>Itinerary (Editable)</h2>
+        <div class="grid itinerary">
+          <article class="card">
+            <h3>Days 1–2 · Bangkok</h3>
+            <ul>
+              <li>Grand Palace & Wat Pho</li>
+              <li>Chao Phraya river cruise</li>
+              <li>Street food at Yaowarat (Chinatown)</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Days 3–5 · Chiang Mai</h3>
+            <ul>
+              <li>Doi Suthep temple</li>
+              <li>Elephant sanctuary (ethical)</li>
+              <li>Night markets</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Days 6–10 · Islands</h3>
+            <ul>
+              <li>Phuket / Krabi beaches</li>
+              <li>Phi Phi boat tour</li>
+              <li>Relax & massages</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="packing" class="section">
+        <h2>Packing Checklist</h2>
+        <div class="packing-actions">
+          <button id="resetChecklist" class="btn secondary" type="button">Reset</button>
+        </div>
+        <div class="grid packing">
+          <article class="card">
+            <h3>Essentials</h3>
+            <ul class="checklist" data-key="essentials">
+              <li><label><input type="checkbox" /> Passports</label></li>
+              <li><label><input type="checkbox" /> Travel insurance</label></li>
+              <li><label><input type="checkbox" /> Credit cards + cash (THB)</label></li>
+              <li><label><input type="checkbox" /> Visas / entry requirements</label></li>
+              <li><label><input type="checkbox" /> Flight tickets / confirmations</label></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Health</h3>
+            <ul class="checklist" data-key="health">
+              <li><label><input type="checkbox" /> Medications</label></li>
+              <li><label><input type="checkbox" /> Sunscreen</label></li>
+              <li><label><input type="checkbox" /> Mosquito repellent</label></li>
+              <li><label><input type="checkbox" /> First aid basics</label></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Tech</h3>
+            <ul class="checklist" data-key="tech">
+              <li><label><input type="checkbox" /> Phone + charger</label></li>
+              <li><label><input type="checkbox" /> Power bank</label></li>
+              <li><label><input type="checkbox" /> Universal adapter</label></li>
+              <li><label><input type="checkbox" /> Camera / GoPro</label></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="info" class="section">
+        <h2>Travel Info</h2>
+        <div class="grid info">
+          <article class="card">
+            <h3>Flights & Hotels</h3>
+            <ul class="info-list">
+              <li><strong>Flight</strong>: Add airline, times, booking refs</li>
+              <li><strong>Bangkok hotel</strong>: Add name, address, check‑in</li>
+              <li><strong>Chiang Mai hotel</strong>: Add details</li>
+              <li><strong>Beach resort</strong>: Add details</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Useful</h3>
+            <ul class="links">
+              <li><a target="_blank" rel="noreferrer" href="https://maps.google.com">Google Maps</a></li>
+              <li><a target="_blank" rel="noreferrer" href="https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=THB">Currency converter</a></li>
+              <li><a target="_blank" rel="noreferrer" href="https://translate.google.com/">Google Translate</a></li>
+              <li><a target="_blank" rel="noreferrer" href="https://www.tourismthailand.org/">Tourism Thailand</a></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Emergency</h3>
+            <ul class="info-list">
+              <li><strong>Emergency number</strong>: 191 (police)</li>
+              <li><strong>Ambulance</strong>: 1669</li>
+              <li><strong>Embassy</strong>: Add your country’s embassy</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made with ❤ for our trip · Oct 8, 2025</p>
+    </footer>
+
+    <script>
+      window.TRIP_TARGET_DATE = "2025-10-08T00:00:00";
+    </script>
+    <script src="./script.js" defer></script>
+  </body>
+  </html>
+
+
